@@ -63,8 +63,10 @@ I learn by shipping: a multi-AZ AWS deployment, a self-hosted homelab, and 16 me
 
 ## Connect
 
-- **Portfolio:** [guganraj.me](https://www.guganraj.me)
-- **Notes:** [notes.guganraj.me](https://notes.guganraj.me)
-- **LinkedIn:** [guganraj-rengaraju](https://www.linkedin.com/in/guganraj-rengaraju)
-- **X:** [@mrtuxcoder](https://x.com/mrtuxcoder)
-- **Email:** guganrajrengaraju@gmail.com
+<p align="center">
+  <a href="https://www.guganraj.me"><img src="https://img.shields.io/badge/Portfolio-guganraj.me-36BCF7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://notes.guganraj.me"><img src="https://img.shields.io/badge/Notes-notes.guganraj.me-2C5364?style=flat-square&logo=markdown&logoColor=white" alt="Notes" /></a>
+  <a href="https://www.linkedin.com/in/guganraj-rengaraju"><img src="https://img.shields.io/badge/LinkedIn-guganraj--rengaraju-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/mrtuxcoder"><img src="https://img.shields.io/badge/X-@mrtuxcoder-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:guganrajrengaraju@gmail.com"><img src="https://img.shields.io/badge/Email-guganrajrengaraju%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
