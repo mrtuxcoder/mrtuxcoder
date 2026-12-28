@@ -1,124 +1,70 @@
-# Hi, I'm Guganraj
-
 <p align="center">
-  <b>Linux • DevOps • Cloud Infrastructure • Automation</b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Guganraj%20Rengaraju&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=Linux%20%C2%B7%20DevOps%20%C2%B7%20Cloud%20Infrastructure%20%C2%B7%20Automation&descSize=18&descAlignY=72" width="100%" alt="Header banner" />
 </p>
 
 <p align="center">
-  Also known as <b>mrtuxcoder</b> — building, deploying, and operating real-world systems.
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=560&lines=Linux+%7C+Docker+%7C+AWS+%7C+Terraform;16+merged+PRs+in+Meshery+%28CNCF%29;I+build+it%2C+deploy+it%2C+and+keep+it+running" alt="Typing SVG" />
 </p>
 
----
+## About
 
-## About Me
+MCA student in Thanjavur, Tamil Nadu. I build and run Linux and cloud infrastructure.
 
-I'm a systems-focused developer working toward a career in **DevOps and Cloud Engineering**, with a background in full-stack development and an MCA in progress.
+I learn by shipping: a multi-AZ AWS deployment, a self-hosted homelab, and Go contributions to Meshery (CNCF).
 
-I enjoy understanding what happens beyond the application code: how systems are deployed, networked, secured, automated, monitored, and kept running.
+- **Open to:** Junior DevOps, Cloud Support, Linux Sysadmin, Junior SRE
+- **Availability:** Full-time from May 1, 2027
+- **Location:** Open to Bengaluru, Chennai, Hyderabad, or remote
 
-I learn by building and operating real projects, troubleshooting deployment issues, and documenting what I learn along the way.
+## Stack
 
-My current focus is Linux system administration, networking, containers, CI/CD, cloud infrastructure, and infrastructure automation.
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+</p>
 
-Currently preparing for **RHCSA** while expanding my hands-on experience with Linux, Docker, AWS, Nginx, and self-hosted infrastructure.
+## Featured work
 
-## Selected Projects
+| Project | What it is | Links |
+| :--- | :--- | :--- |
+| **Guidra** | Terraform for 2 AZs on AWS: 2 private EC2 instances behind an ALB, Git-SHA image tags in ECR, zero-SSH deploys via SSM, CloudWatch alarms | [Live](https://www.guidra.tech) · [Case study](https://notes.guganraj.me/case-study/guidra-aws) |
+| **Chronicle** | Self-hosted publishing platform on Docker Compose. Multi-arch GHCR builds, Tailscale, Nginx, reboot recovery tests | [Repo](https://github.com/mrtuxcoder/Chronicle) · [Case study](https://notes.guganraj.me/case-study/chronicle) |
+| **LANBox** | Private LAN file sharing with a Bash installer and Nginx reverse proxy | [Repo](https://github.com/mrtuxcoder/LANBox) · [Case study](https://notes.guganraj.me/case-study/lanbox) |
+| **OpsRoom** | Telegram SRE war-room for the Flip the Switch hackathon (Nov 2026). Agents read ALB health and CloudWatch logs. SSM restarts need human approval | [Repo](https://github.com/mrtuxcoder/OpsRoom) · [Blog](https://notes.guganraj.me/blogs/opsroom/) |
+| **Meshery (CNCF)** | 16 merged PRs in Go. Work covers Kubernetes cluster IDs, error propagation, retry with backoff, and unit tests | [PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amrtuxcoder+-user%3Amrtuxcoder&type=pullrequests) |
+| **my-scripts** | Bash scripts for Linux health checks, cron jobs, and maintenance | [Repo](https://github.com/mrtuxcoder/my-scripts) |
 
-### Guidra — AWS Production Deployment
+## GitHub
 
-A full-stack learning platform deployed on AWS, built around a containerized application and cloud infrastructure.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrtuxcoder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrtuxcoder&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+</p>
 
-**Infrastructure and deployment:**
-- AWS EC2 instances behind an Application Load Balancer
-- Custom VPC with public and private subnets
-- Docker and Docker Compose for application deployment
-- Amazon ECR for container image storage
-- GitHub Actions for CI/CD
-- IAM roles and permissions for AWS access
-- HTTPS, DNS, and production configuration
-- CloudWatch alarms with SNS email notifications
-- MongoDB Atlas for application data
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mrtuxcoder&theme=tokyonight&hide_border=true" alt="Streak stats" />
+</p>
 
-**Current focus:** infrastructure as code, observability, and improving deployment and recovery workflows.
-
-
-### Chronicle — Homelab & CI/CD
-
-A self-hosted publishing platform used to explore containerization, Linux server administration, and automated deployment.
-
-**Infrastructure and deployment:**
-- Dockerized frontend, backend, and MongoDB
-- Docker Compose orchestration and container networking
-- Nginx reverse proxy
-- Persistent data with Docker volumes
-- GitHub Actions CI/CD
-- Container image publishing
-- Automated deployment to a Linux homelab server
-- Private device connectivity using Tailscale
-- Deployment troubleshooting and reboot recovery testing
-
-[Read the Chronicle homelab case study](https://notes.guganraj.me/case-study/chronicle)
-
-### LANBox — Linux File-Sharing Deployment
-
-A file-sharing application that I use to explore Linux deployment automation and self-hosted services.
-
-**Focus areas:**
-- Linux server administration
-- Application deployment and configuration
-- Networking and service accessibility
-- Repeatable deployment workflows
-
-[Explore my projects and case studies](https://www.guganraj.me)
-
-### Freelance Web Development
-
-Delivered a responsive website for a local business, covering frontend development, domain and hosting configuration, production deployment, SEO improvements, and client feedback.
-
----
-
-## Technical Skills
-
-**Linux & Systems**
-
-Linux • Bash • SSH • System Administration • Networking • Firewalls • Storage
-
-**Containers & Infrastructure**
-
-Docker • Docker Compose • Nginx • Container Networking • Persistent Storage • Homelab
-
-**Cloud & Automation**
-
-AWS EC2 • S3 • IAM • ECR • VPC • Application Load Balancer • GitHub Actions • CI/CD
-
-**Application Development**
-
-Node.js • Express.js • React • MongoDB • REST APIs
-
-**Monitoring & Infrastructure as Code**
-
-CloudWatch • SNS • Terraform *(learning)* • Prometheus & Grafana *(learning)*
-
----
-
-## Currently Learning
-
-- RHCSA and Linux system administration
-- Linux networking and troubleshooting
-- Bash automation and operational scripting
-- Terraform and infrastructure as code
-- Prometheus, Grafana, and observability
-- Deployment reliability and recovery practices
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrtuxcoder/mrtuxcoder/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrtuxcoder/mrtuxcoder/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/mrtuxcoder/mrtuxcoder/output/snake.svg" alt="Contribution snake" />
+  </picture>
+</p>
 
 ## Connect
 
 - **Portfolio:** [guganraj.me](https://www.guganraj.me)
-- **LinkedIn:** [Guganraj Rengaraju](https://www.linkedin.com/in/guganraj-rengaraju)
+- **Notes:** [notes.guganraj.me](https://notes.guganraj.me)
+- **LinkedIn:** [guganraj-rengaraju](https://www.linkedin.com/in/guganraj-rengaraju)
 - **X:** [@mrtuxcoder](https://x.com/mrtuxcoder)
 - **Email:** guganrajrengaraju@gmail.com
-
-<p align="center">
-  <i>Learning systems by building, deploying, troubleshooting, and improving them.</i>
-</p>
