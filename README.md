@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=560&lines=Linux+%7C+Docker+%7C+AWS+%7C+Terraform;16+merged+PRs+in+Meshery+%28CNCF%29;I+build+it%2C+deploy+it%2C+and+keep+it+running" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=560&lines=Linux+%7C+Docker+%7C+AWS+%7C+Terraform;16+merged+open-source+PRs%2C+most+in+Meshery+%28CNCF%29;I+build+it%2C+deploy+it%2C+and+keep+it+running" alt="Typing SVG" />
 </p>
 
 ## About
 
 MCA student in Thanjavur, Tamil Nadu. I build and run Linux and cloud infrastructure.
 
-I learn by shipping: a multi-AZ AWS deployment, a self-hosted homelab, and Go contributions to Meshery (CNCF).
+I learn by shipping: a multi-AZ AWS deployment, a self-hosted homelab, and 16 merged open-source PRs, most in Meshery (CNCF).
 
 - **Open to:** Junior DevOps, Cloud Support, Linux Sysadmin, Junior SRE
 - **Availability:** Full-time from May 1, 2027
@@ -39,7 +39,7 @@ I learn by shipping: a multi-AZ AWS deployment, a self-hosted homelab, and Go co
 | **Chronicle** | Self-hosted publishing platform on Docker Compose. Multi-arch GHCR builds, Tailscale, Nginx, reboot recovery tests | [Repo](https://github.com/mrtuxcoder/Chronicle) · [Case study](https://notes.guganraj.me/case-study/chronicle) |
 | **LANBox** | Private LAN file sharing with a Bash installer and Nginx reverse proxy | [Repo](https://github.com/mrtuxcoder/LANBox) · [Case study](https://notes.guganraj.me/case-study/lanbox) |
 | **OpsRoom** | Telegram SRE war-room for the Flip the Switch hackathon (Nov 2026). Agents read ALB health and CloudWatch logs. SSM restarts need human approval | [Repo](https://github.com/mrtuxcoder/OpsRoom) · [Blog](https://notes.guganraj.me/blogs/opsroom/) |
-| **Meshery (CNCF)** | 16 merged PRs in Go. Work covers Kubernetes cluster IDs, error propagation, retry with backoff, and unit tests | [PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amrtuxcoder+-user%3Amrtuxcoder&type=pullrequests) |
+| **Meshery (CNCF)** | 11 merged Go PRs: meshkit (6), meshsync (2), meshery (2), meshery-operator (1). Work covers Kubernetes cluster IDs, error propagation, retry with backoff, and unit tests | [PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amrtuxcoder+-user%3Amrtuxcoder&type=pullrequests) |
 | **my-scripts** | Bash scripts for Linux health checks, cron jobs, and maintenance | [Repo](https://github.com/mrtuxcoder/my-scripts) |
 
 ## GitHub
