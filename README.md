@@ -35,10 +35,10 @@ I learn by shipping: a multi-AZ AWS deployment, a self-hosted homelab, and 16 me
 
 | Project | What it is | Links |
 | :--- | :--- | :--- |
-| **Guidra** | Terraform for 2 AZs on AWS: 2 private EC2 instances behind an ALB, Git-SHA image tags in ECR, zero-SSH deploys via SSM, CloudWatch alarms | [Live](https://www.guidra.tech) · [Case study](https://notes.guganraj.me/case-study/guidra-aws) |
-| **Chronicle** | Self-hosted publishing platform on Docker Compose. Multi-arch GHCR builds, Tailscale, Nginx, reboot recovery tests | [Repo](https://github.com/mrtuxcoder/Chronicle) · [Case study](https://notes.guganraj.me/case-study/chronicle) |
-| **LANBox** | Private LAN file sharing with a Bash installer and Nginx reverse proxy | [Repo](https://github.com/mrtuxcoder/LANBox) · [Case study](https://notes.guganraj.me/case-study/lanbox) |
-| **OpsRoom** | Telegram SRE war-room for the Flip the Switch hackathon (Nov 2026). Agents read ALB health and CloudWatch logs. SSM restarts need human approval | [Repo](https://github.com/mrtuxcoder/OpsRoom) · [Blog](https://notes.guganraj.me/blogs/opsroom/) |
+| **Guidra** | Terraform for 2 AZs on AWS: 2 private EC2 instances behind an ALB, Git-SHA image tags in ECR, zero-SSH deploys via SSM, CloudWatch alarms | [Live](https://www.guidra.tech) · [Case study](https://notes.mrtuxcoder.dev/case-study/guidra-aws) |
+| **Chronicle** | Self-hosted publishing platform on Docker Compose. Multi-arch GHCR builds, Tailscale, Nginx, reboot recovery tests | [Repo](https://github.com/mrtuxcoder/Chronicle) · [Case study](https://notes.mrtuxcoder.dev/case-study/chronicle) |
+| **LANBox** | Private LAN file sharing with a Bash installer and Nginx reverse proxy | [Repo](https://github.com/mrtuxcoder/LANBox) · [Case study](https://notes.mrtuxcoder.dev/case-study/lanbox) |
+| **OpsRoom** | Telegram SRE war-room for the Flip the Switch hackathon (Nov 2026). Agents read ALB health and CloudWatch logs. SSM restarts need human approval | [Repo](https://github.com/mrtuxcoder/OpsRoom) · [Blog](https://notes.mrtuxcoder.dev/blogs/opsroom/) |
 | **Meshery (CNCF)** | 11 merged Go PRs: meshkit (6), meshsync (2), meshery (2), meshery-operator (1). Work covers Kubernetes cluster IDs, error propagation, retry with backoff, and unit tests | [PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amrtuxcoder+-user%3Amrtuxcoder&type=pullrequests) |
 | **my-scripts** | Bash scripts for Linux health checks, cron jobs, and maintenance | [Repo](https://github.com/mrtuxcoder/my-scripts) |
 
@@ -64,8 +64,8 @@ I learn by shipping: a multi-AZ AWS deployment, a self-hosted homelab, and 16 me
 ## Connect
 
 <p align="center">
-  <a href="https://www.guganraj.me"><img src="https://img.shields.io/badge/Portfolio-guganraj.me-36BCF7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://notes.guganraj.me"><img src="https://img.shields.io/badge/Notes-notes.guganraj.me-2C5364?style=flat-square&logo=markdown&logoColor=white" alt="Notes" /></a>
+  <a href="https://www.mrtuxcoder.dev"><img src="https://img.shields.io/badge/Portfolio-mrtuxcoder.dev-36BCF7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://notes.mrtuxcoder.dev"><img src="https://img.shields.io/badge/Notes-notes.mrtuxcoder.dev-2C5364?style=flat-square&logo=markdown&logoColor=white" alt="Notes" /></a>
   <a href="https://www.linkedin.com/in/guganraj-rengaraju"><img src="https://img.shields.io/badge/LinkedIn-guganraj--rengaraju-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/mrtuxcoder"><img src="https://img.shields.io/badge/X-@mrtuxcoder-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:guganrajrengaraju@gmail.com"><img src="https://img.shields.io/badge/Email-guganrajrengaraju%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
